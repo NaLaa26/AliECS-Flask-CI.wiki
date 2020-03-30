@@ -1,1 +1,1 @@
-欢迎阅读FLASK-CI项目的文档。
+欢迎阅读FLASK-CI项目的文档。请clone到本地后阅读
